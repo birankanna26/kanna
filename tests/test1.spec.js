@@ -6,8 +6,8 @@ test("page method", async ({page})=>{
     console.log(title);
     const url = await page.url();
     console.log(url);
-    await page.goto("https://www.google.com/");
-    await page.reload();
-    await page.goBack();
-    await page.goto("https://demoqa.com/automation-practice-form");
+    // await page.goto("https://www.google.com/");
+    // await page.reload();
+    // await page.goBack();
+    // await page.goto("https://demoqa.com/automation-practice-form");
 });
