@@ -7,7 +7,7 @@ test("page method", async ({page})=>{
     const url = await page.url();
     console.log(url);
     console.log('changes done to check poll scm')
-    console.log('changes done to check poll scm2')
+    console.log('changes done to check poll scm3')
     // await page.goto("https://www.google.com/");
     // await page.reload();
     // await page.goBack();
